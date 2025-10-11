@@ -10,7 +10,7 @@ My experience spans international operations, marketing strategy, and project ma
 - **Other skills:** B2B partnerships, project management, marketing strategy, and outdoor leadership  
 
 ### 🌍 About Me
-When I’m not working or studying, you’ll find me **snowboarding, climbing, or exploring** the mountains. I’m always looking for ways to connect Design, technology, sustainability, and outdoor adventure.
+When I’m not working or studying, you’ll find me snowboarding, climbing, or exploring the mountains. I’m always looking for ways to connect Design, technology, sustainability, and outdoor adventure.
 
 📫 Reach me at [kimbkramers@gmail.com](mailto:kimbkramers@gmail.com)  
 🔗 [LinkedIn](https://www.linkedin.com/in/kim-kramers-026009221) | [GitHub](https://github.com/Kkramers)
