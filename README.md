@@ -5,7 +5,7 @@ I'm a Master's student in **Sports Technology** at KTH Royal Institute of Techno
 My experience spans international operations, marketing strategy, and project management, including roles at Alpine Adventures and Snowberry Ski Hire. I thrive in cross-functional environments where technical problem-solving meets creative collaboration.
 
 ### 🛠️ Technologies & Skills
-- **Languages & Tools:** Python, SQL, MATLAB, SolidWorks, Excel  
+- **Languages & Tools:** Python, MATLAB, SolidWorks, Excel  
 - **Domains:** Sports Technology, Biomechanics, Data Visualization, Operations & Marketing   
 - **Other skills:** B2B partnerships, project management, marketing strategy, and outdoor leadership  
 
